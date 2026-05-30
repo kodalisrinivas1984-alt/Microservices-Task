@@ -8,6 +8,7 @@ app.get('/health', (req, res) => {
   res.json({ status: 'Gateway Service is healthy' });
 });
 
+
 app.get('/api/users', async (req, res) => {
   try {
     const response = await axios.get('http://user-service:3000/users');
